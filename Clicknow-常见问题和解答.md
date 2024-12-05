@@ -13,7 +13,7 @@ Table of Contents
 * [我遇到了其它问题](#我遇到了其它问题)
 
 ### 如何激活 Clicknow？
-[📚【教程】如何激活 Clicknow，激活码在哪？](https://github.com/laike9m/Xylect/issues/6)
+[📚【教程】如何激活 Clicknow，激活码在哪？](https://github.com/laike9m/Clicknow/wiki/%F0%9F%93%9A%E3%80%90%E6%95%99%E7%A8%8B%E3%80%91%E5%A6%82%E4%BD%95%E6%BF%80%E6%B4%BB-Clicknow%EF%BC%8C%E6%BF%80%E6%B4%BB%E7%A0%81%E5%9C%A8%E5%93%AA%EF%BC%9F)
 
 ### 一份激活码可以激活几台设备？
 两台
@@ -53,4 +53,4 @@ Table of Contents
 | Powerpoint     | 双击选择有概率不触发    |
 
 ### 我遇到了其它问题
-请[开启 log，然后把文件发给我](https://github.com/laike9m/Xylect/issues/7)，这样能让问题更快被解决。
+请[开启 log，然后把文件发给我](https://github.com/laike9m/Clicknow/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF-log-%E5%B8%AE%E5%8A%A9%E5%BC%80%E5%8F%91%E8%80%85%E8%B0%83%E8%AF%95%EF%BC%9F)，这样能让问题更快被解决。
