@@ -18,6 +18,10 @@ Post your question on [Reddit: r/ClicknowAI](https://www.reddit.com/r/ClicknowAI
 
 When posting, please:
 - Attach a screenshot or recording to show the problem;
-- Attach necessary information: Clicknow version, macOS version, machine architecture (Intel, ARM)
+- Provide necessary information
+  - In what app does the problem happen?
+  - Clicknow version
+  - macOS version
+  - machine architecture (Intel, ARM)
 
-In case you need to send me debug logs: laike9m @ gmail.com
+In case you want to send debug logs: laike9m @ gmail.com
