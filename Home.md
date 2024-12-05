@@ -16,10 +16,10 @@ Here's a list of documentation that might help you:
 
 Post your question on [Reddit: r/ClicknowAI](https://www.reddit.com/r/ClicknowAI/), I'd be happy to help.
 
-When posting, please:
-- Attach a screenshot or recording to show the problem;
+When asking for help, please:
+- Attach a **screenshot or recording** to show the problem;
 - Provide necessary information
-  - In what app does the problem happen?
+  - **In what app does the problem happen?**
   - Clicknow version
   - macOS version
   - machine architecture (Intel, ARM)
