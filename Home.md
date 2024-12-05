@@ -14,7 +14,7 @@ Here's a list of documentation that might help you:
 
 ## But I need more help...
 
-Post your question on [Reddit: r/ClicknowAI](https://www.reddit.com/r/ClicknowAI/), I'd be very happy to help.
+Post your question on [Reddit: r/ClicknowAI](https://www.reddit.com/r/ClicknowAI/), I'd be happy to help.
 
 When posting, please:
 - Attach a screenshot or recording to show the problem;
