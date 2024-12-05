@@ -1,7 +1,7 @@
 Table of Contents
 =================
 
-* [怎么激活 Clicknow？](#怎么激活-clicknow)
+* [如何激活 Clicknow？](#如何激活-clicknow)
 * [一份激活码可以激活几台设备？](#一份激活码可以激活几台设备)
 * [为什么我在状态栏找不到 clicknow 的放大镜图标？](#为什么我在状态栏找不到-clicknow-的放大镜图标)
 * [激活时显示 "Invalid key" 或 "Unexpected error"](#激活时显示-invalid-key-或-unexpected-error)
@@ -12,7 +12,7 @@ Table of Contents
 * [Clicknow 在某个 app 里不工作](#clicknow-在某个-app-里不工作)
 * [我遇到了其它问题](#我遇到了其它问题)
 
-### 怎么激活 Clicknow？
+### 如何激活 Clicknow？
 [📚【教程】如何激活 Clicknow，激活码在哪？](https://github.com/laike9m/Xylect/issues/6)
 
 ### 一份激活码可以激活几台设备？
