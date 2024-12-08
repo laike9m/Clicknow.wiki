@@ -12,6 +12,8 @@ Here's a list of documentation that might help you:
 - [Clicknow 常见问题和解答](https://github.com/laike9m/Clicknow/wiki/Clicknow-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E5%92%8C%E8%A7%A3%E7%AD%94)
 - [如何开启 log 帮助开发者调试？](https://github.com/laike9m/Clicknow/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF-log-%E5%B8%AE%E5%8A%A9%E5%BC%80%E5%8F%91%E8%80%85%E8%B0%83%E8%AF%95%EF%BC%9F)
 
+The official [blog](https://clicknow.ai/blog) also has a ton of information.
+
 ## But I need more help...
 
 Post your question on [Reddit: r/ClicknowAI](https://www.reddit.com/r/ClicknowAI/), I'd be happy to help.
