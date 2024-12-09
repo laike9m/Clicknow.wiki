@@ -1,5 +1,3 @@
-## Terms of Use
-
 By accessing the website at [Clicknow](https://clicknow.ai/) you are agreeing to be bound by these terms of service of \*\***laike9m Studio**\*\*, all applicable laws and regulations, and agree that you are responsible for compliance with any applicable local laws. If you do not agree with any of these terms, you are prohibited from using or accessing this site. The materials contained in this website are protected by applicable copyright and trademark law. Our [Privacy Policy](https://clicknow.ai/blog/privacy-policy) explains what personal information we collect and how it’s used and shared, and [Paddle's Acceptable Use Policy](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle) outlines some of your responsibilities when you are purchasing on the website.
 
 ### Use License
