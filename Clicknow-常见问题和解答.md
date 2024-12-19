@@ -6,6 +6,7 @@ Table of Contents
 * [为什么我在状态栏找不到 clicknow 的放大镜图标？](#为什么我在状态栏找不到-clicknow-的放大镜图标)
 * [激活时显示 "Invalid key" 或 "Unexpected error"](#激活时显示-invalid-key-或-unexpected-error)
 * [划词没反应，无法弹出 clicknow 的悬浮窗口](#划词没反应无法弹出-clicknow-的悬浮窗口)
+* [如同时使用 PopClip 和 Clicknow？](https://clicknow.ai/blog/clicknow-and-popclip)
 * [需要点击弹出的图标两次，才能使用翻译或解释](#需要点击弹出的图标两次才能使用翻译或解释)
 * [无返回结果，一直 loading](#无返回结果一直-loading)
 * [我在使用某个 app 时，不想激活 clicknow](#我在使用某个-app-时不想激活-clicknow)
