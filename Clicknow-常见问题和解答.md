@@ -47,13 +47,7 @@ Table of Contents
 <img width="552" alt="image" src="https://github.com/user-attachments/assets/965e755a-b86f-4d5b-8529-2fe3505f3ac8">
 
 ### Clicknow 在某个 app 里不工作
-某些 app 和 Clicknow 不兼容或不完全兼容（类似情况在 PopClip 中也存在），包括
-|       App      | Status |
-|:--------------:|:------:|
-| Adobe 所有 app | 不兼容 |
-| 微信读书     | 不兼容    |
-| 飞书文档    | 部分文档不兼容   |
-| Powerpoint     | 双击选择有概率不触发    |
+某些 app 和 Clicknow 不兼容或不完全兼容（类似情况在 PopClip 中也存在），具体情况参考 [App compatibility](https://github.com/laike9m/Clicknow/wiki/App-compatibility) 页面。
 
 ### 我遇到了其它问题
 请[开启 log，然后把文件发给我](https://github.com/laike9m/Clicknow/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF-log-%E5%B8%AE%E5%8A%A9%E5%BC%80%E5%8F%91%E8%80%85%E8%B0%83%E8%AF%95%EF%BC%9F)，这样能让问题更快被解决。
