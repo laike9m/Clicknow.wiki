@@ -5,6 +5,7 @@ Here's a list of apps that have known issues:
 | App | Status |
 | :-: | :-: |
 | Every Adobe app | not compatible |
+| Powerpoint | double click triggering has chances to fail |
 | Wechat Reading (微信读书) | not compatible |
 | Feishu/Lark Docs (飞书文档) | may not work in certain docs |
-| Powerpoint | double click triggering has chances to fail |
+| QQ | not compatible |
