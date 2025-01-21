@@ -9,4 +9,4 @@ Here's a list of apps that have known issues:
 | Wechat Reading (微信读书) | not compatible |
 | Feishu/Lark Docs (飞书文档) | may not work in certain docs |
 | QQ | not compatible |
-| Anki | using PopClip and Clicknow together is not supported. Recommended to [disable PopClip in Anki](https://forum.popclip.app/t/bug-report-text-is-pasted-incorrectly-in-anki-when-popclip-is-running/2228) |
+| Anki | using PopClip and Clicknow together is not supported.  Please [disable PopClip in Anki](https://forum.popclip.app/t/bug-report-text-is-pasted-incorrectly-in-anki-when-popclip-is-running/2228) |
