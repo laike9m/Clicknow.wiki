@@ -10,7 +10,7 @@ After [purchasing](https://clicknow.ai/?buy) Clicknow, here's how to activate it
 
 * ### Step 3. Open the PDF, find and copy the `Transaction id`, this is your license key.
 
-  ⚠️ don't copy extra characters or spaces. The transaction id always starts with `txn_`.
+  ⚠️ don't copy extra characters or spaces. The transaction starts with `txn_`, so you need to copy it as well.
 
   <img width="600" src="https://github.com/user-attachments/assets/5f80b52e-1d43-48b3-8ab8-bb85ee859fce">
 
