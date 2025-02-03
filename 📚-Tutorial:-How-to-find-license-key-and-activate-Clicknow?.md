@@ -8,9 +8,9 @@ After [purchasing](https://clicknow.ai/?buy) Clicknow, here's how to activate it
 
   <img width="400" alt="image" src="https://github.com/laike9m/Xylect/assets/2592205/d0be688f-6fba-4c4b-9dee-709e7d2cd830">
 
-* ### Step 3. Open the PDF, find and copy the **Transaction id**, this is your license key.
+* ### Step 3. Open the PDF, find and copy the `Transaction id`, this is your license key.
 
-  ⚠️ don't copy extra characters or spaces
+  ⚠️ don't copy extra characters or spaces. The transaction id always starts with `txn_`.
 
   <img width="600" src="https://github.com/user-attachments/assets/5f80b52e-1d43-48b3-8ab8-bb85ee859fce">
 
