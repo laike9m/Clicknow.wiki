@@ -10,7 +10,7 @@
 
 * ### Step 3. 打开 pdf, 找到并复制 **Transaction id**，这就是你的激活码
 
-  ⚠️ 一定不要复制多余的字符  
+  ⚠️ 一定不要复制多余的字符。注意 `txn_` 的部分也要复制。  
   <img width="600" src="https://github.com/user-attachments/assets/5f80b52e-1d43-48b3-8ab8-bb85ee859fce">
 
 * ### Step 4. 在 Mac 顶部的状态栏找到 Clicknow 的**放大镜图标**，选择 **"激活 Clicknow"**
