@@ -20,6 +20,6 @@ After [purchasing](https://clicknow.ai/?buy) Clicknow, here's how to activate it
 
 * ### Step 5. Finally, enter the **Transaction id**, and activate Clicknow
 
-  <img width="600" src="https://s2.loli.net/2025/03/31/kESMHfr4vmCqgu1.png" />
+  <img width="500" src="https://s2.loli.net/2025/03/31/kESMHfr4vmCqgu1.png" />
 
 Still having issues? Post your question on [Reddit: r/ClicknowAI](https://www.reddit.com/r/ClicknowAI/), I'd be happy to help.
