@@ -16,10 +16,10 @@ After [purchasing](https://clicknow.ai/?buy) Clicknow, here's how to activate it
 
 * ### Step 4. Find Clicknow's icon (the magnifying glass) in your Mac's top status bar, click **"License"**
 
-  <img width="194" alt="image" src="https://github.com/user-attachments/assets/ce486aa1-ddec-49ef-8206-987fdfb092f2">
+  <img width="194" alt="image" src="https://s2.loli.net/2025/03/31/rjqnspKYa4mioRZ.png">
 
 * ### Step 5. Finally, enter the **Transaction id**, and activate Clicknow
 
-  ![activation2](https://github.com/user-attachments/assets/d03cf501-9b8a-420e-adf5-009d3c55aeab)
+  <img width="600" src="https://s2.loli.net/2025/03/31/kESMHfr4vmCqgu1.png" />
 
 Still having issues? Post your question on [Reddit: r/ClicknowAI](https://www.reddit.com/r/ClicknowAI/), I'd be happy to help.
