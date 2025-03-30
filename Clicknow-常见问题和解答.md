@@ -20,7 +20,7 @@ Table of Contents
 两台
 
 ### 为什么我在状态栏找不到 clicknow 的放大镜图标？
-图标长这样： <img width="24" alt="image" src="https://github.com/user-attachments/assets/164f9fb1-86db-4278-b0f6-2e788c9b7592">
+图标长这样： <img width="24" alt="image" src="https://s2.loli.net/2025/03/31/8J23xPABXShsZ7O.png">
 
 如果找不到，多半是因为图标太多导致 clicknow 被刘海（Notch）挡住，或是被隐藏。
 推荐安装 [Menu Bar Spacing](https://sindresorhus.com/menu-bar-spacing) 这个 app 来减小图标间距，以显示更多图标。
@@ -33,18 +33,19 @@ Table of Contents
 ### 划词没反应，无法弹出 clicknow 的悬浮窗口
 请检查下面这个开关是否打开
 
-<img width="695" alt="image" src="https://github.com/user-attachments/assets/2e6eb2de-a96b-4dc2-829d-7fa11d13eea5">
+<img width="695" alt="image" src="https://s2.loli.net/2025/03/31/QUxdH7gkP21E38e.png">
 
 ### 需要点击弹出的图标两次，才能使用翻译或解释
 在某些机器上有概率发生，是已知问题，正在调查原因。可以先设置通过快捷键启动 clicknow（效果和划词一样甚至更方便）：
-<img width="552" alt="image" src="https://github.com/user-attachments/assets/23f17317-96ef-436e-bd32-e33c45bd095e">
+<img width="552" alt="image" src="https://s2.loli.net/2025/03/31/arOj7qNgvz5GTuS.png">
 
 ### 无返回结果，一直 loading
 可能是翻墙软件导致的。可以尝试把 laike9m.com 加入**直连名单**（即不走翻墙）看看是否 work
 
 ### 我在使用某个 app 时，不想激活 clicknow
 可以把这个 app 加入禁用列表，这样在 app 里就不会激活 Clicknow 了
-<img width="552" alt="image" src="https://github.com/user-attachments/assets/965e755a-b86f-4d5b-8529-2fe3505f3ac8">
+
+<img width="552" alt="image" src="https://s2.loli.net/2025/03/31/T7h4RqgbIDdMXPw.png">
 
 ### Clicknow 在某个 app 里不工作
 某些 app 和 Clicknow 不兼容或不完全兼容（类似情况在 PopClip 中也存在），具体情况参考 [App compatibility](https://github.com/laike9m/Clicknow/wiki/App-compatibility) 页面。
