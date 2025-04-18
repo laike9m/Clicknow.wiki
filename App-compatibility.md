@@ -12,3 +12,4 @@ Here's a list of apps that have known issues:
 | Anki | Using PopClip and Clicknow together is not supported.  Please [disable PopClip in Anki](https://forum.popclip.app/t/bug-report-text-is-pasted-incorrectly-in-anki-when-popclip-is-running/2228) |
 | Bob | not compatible |
 | Apple Books | not compatible |
+| Remote desktop/Virtual machine | not compatible |
