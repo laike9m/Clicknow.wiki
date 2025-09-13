@@ -13,3 +13,4 @@ Here's a list of apps that have known issues:
 | Bob | not compatible |
 | Apple Books | not compatible |
 | Remote desktop/Virtual machine | not compatible |
+| Readwise | not compatible |
